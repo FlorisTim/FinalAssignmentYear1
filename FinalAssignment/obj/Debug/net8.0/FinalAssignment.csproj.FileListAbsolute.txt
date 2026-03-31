@@ -1,0 +1,14 @@
+C:\Users\floti\Desktop\FinalAssignment\FinalAssignment\bin\Debug\net8.0\FinalAssignment.exe
+C:\Users\floti\Desktop\FinalAssignment\FinalAssignment\bin\Debug\net8.0\FinalAssignment.deps.json
+C:\Users\floti\Desktop\FinalAssignment\FinalAssignment\bin\Debug\net8.0\FinalAssignment.runtimeconfig.json
+C:\Users\floti\Desktop\FinalAssignment\FinalAssignment\bin\Debug\net8.0\FinalAssignment.dll
+C:\Users\floti\Desktop\FinalAssignment\FinalAssignment\bin\Debug\net8.0\FinalAssignment.pdb
+C:\Users\floti\Desktop\FinalAssignment\FinalAssignment\obj\Debug\net8.0\FinalAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\floti\Desktop\FinalAssignment\FinalAssignment\obj\Debug\net8.0\FinalAssignment.AssemblyInfoInputs.cache
+C:\Users\floti\Desktop\FinalAssignment\FinalAssignment\obj\Debug\net8.0\FinalAssignment.AssemblyInfo.cs
+C:\Users\floti\Desktop\FinalAssignment\FinalAssignment\obj\Debug\net8.0\FinalAssignment.csproj.CoreCompileInputs.cache
+C:\Users\floti\Desktop\FinalAssignment\FinalAssignment\obj\Debug\net8.0\FinalAssignment.dll
+C:\Users\floti\Desktop\FinalAssignment\FinalAssignment\obj\Debug\net8.0\refint\FinalAssignment.dll
+C:\Users\floti\Desktop\FinalAssignment\FinalAssignment\obj\Debug\net8.0\FinalAssignment.pdb
+C:\Users\floti\Desktop\FinalAssignment\FinalAssignment\obj\Debug\net8.0\FinalAssignment.genruntimeconfig.cache
+C:\Users\floti\Desktop\FinalAssignment\FinalAssignment\obj\Debug\net8.0\ref\FinalAssignment.dll
